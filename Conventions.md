@@ -1,23 +1,4 @@
-### TOC: ATLP Dev Conventions
 
----
-
-1. [Branch Naming](#branch-naming)
-2. [Commit Message](#commit-message)
-   1. [Message Header](#message-header)
-   2. [Message Body](#message-body)
-   3. [Message Footer](#message-footer)
-   4. [Message Example](#message-example)
-3. [Pull Request](#pull-request)
-   1. [PR Title](#pr-title)
-   2. [PR Description Template](#pr-description-template)
-   3. [PR Example](#pr-example)
-   4. [PR Etiquette](#pr-etiquette)
-4. [Pivotal Tracker/Trello Story](#pivotal-tracker/trello-story)
-   1. [Feature Story](#feature)
-   2. [Bug Story](#bug)
-   3. [Chore Story](#chore)
-5. [Repo Readme](#repo-readme)
 
 ### Branch Naming
 
